@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Screen Off</string>
+    <string name="service_label">One-Tap Screen Off</string>
+    <string name="service_description">Allows Screen Off to turn off and lock the display immediately when you tap the app icon.</string>
+    <string name="shortcut_settings">Settings</string>
+</resources>
